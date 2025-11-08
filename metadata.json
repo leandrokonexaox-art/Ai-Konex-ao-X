@@ -1,0 +1,8 @@
+{
+  "name": "Ai Konexão X",
+  "description": "Uma poderosa suíte de criação de conteúdo para redes sociais, utilizando a API Gemini para geração de vídeo, criação e edição de imagens, chat em tempo real, conversas de voz ao vivo e análise inteligente de conteúdo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
